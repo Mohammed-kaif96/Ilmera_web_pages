@@ -1,0 +1,531 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ilmera — Home</title>
+
+  <!-- main stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="site-header" role="banner">
+    <div class="container nav-row">
+      <a class="brand" href="#" aria-label="Ilmera home">
+        <img src="Ilmera logo.png" alt="Ilmera logo" class="brand__img">
+      </a>
+
+      <nav class="main-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><button class="nav-item active" data-key="home">Home</button></li>
+          <li><button class="nav-item" data-key="about">About us</button></li>
+          <li><button class="nav-item" data-key="courses">Courses</button></li>
+          <li><button class="nav-item" data-key="workshops">Blogs</button></li>
+          <li><button class="nav-item" data-key="blogs">Contact Us</button></li>
+        </ul>
+      </nav>
+
+      <a class="btn-register" href="#register">Register now</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" aria-label="Hero">
+    <div class="container hero-row">
+      <div class="hero-content">
+        <h1 class="hero-title">
+          Elevate your Skills<br>
+          with our <span class="highlight">Experts</span>
+        </h1>
+
+        <a class="btn btn-primary" href="#courses">Explore courses</a>
+      </div>
+
+      <div class="hero-media">
+        <!-- single image file (user's folder) -->
+        <img src="ilmera hero.png" alt="Students smiling" class="hero-img">
+      </div>
+    </div>
+  </section>
+
+<section class="section-features" aria-label="Why choose us">
+  <div class="section-features__inner">
+
+    <article class="sf-card">
+      <div class="sf-icon" aria-hidden="true">
+        <!-- monitor/exam icon -->
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="2" y="3" width="20" height="14" rx="2" fill="#e6f8ff"/>
+          <rect x="5" y="6" width="10" height="2" rx="1" fill="#19A5E6"/>
+          <rect x="5" y="9.5" width="6.2" height="1.2" rx="0.6" fill="#19A5E6"/>
+          <rect x="5" y="12.2" width="8" height="1.2" rx="0.6" fill="#19A5E6"/>
+        </svg>
+      </div>
+      <div class="sf-body">
+        <h3 class="sf-title">Learn The Latest Skills</h3>
+        <p class="sf-desc">Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a BC, making it over 2000 years old.</p>
+      </div>
+    </article>
+
+    <article class="sf-card">
+      <div class="sf-icon" aria-hidden="true">
+        <!-- checklist icon -->
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="2" y="3" width="20" height="18" rx="3" fill="#e6f8ff"/>
+          <path d="M8 9l2 2 5-5" stroke="#19A5E6" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+          <rect x="6.5" y="13" width="5" height="1.2" rx="0.6" fill="#bfeefe"/>
+        </svg>
+      </div>
+      <div class="sf-body">
+        <h3 class="sf-title">Get Ready For a Career</h3>
+        <p class="sf-desc">Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a BC, making it over 2000 years old.</p>
+      </div>
+    </article>
+
+    <article class="sf-card">
+      <div class="sf-icon" aria-hidden="true">
+        <!-- certificate icon -->
+        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="2" y="3" width="20" height="14" rx="3" fill="#e6f8ff"/>
+          <circle cx="12" cy="7.5" r="1.9" fill="#19A5E6"/>
+          <path d="M10.3 13l1.7-1.05 1.7 1.05v4.2l-1.7-1.05-1.7 1.05V13z" fill="#ffd166"/>
+        </svg>
+      </div>
+      <div class="sf-body">
+        <h3 class="sf-title">Earn a Certificate</h3>
+        <p class="sf-desc">Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a BC, making it over 2000 years old.</p>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+
+<section class="popular-courses" aria-label="Popular Courses">
+  <div class="pc-inner">
+
+    <div class="pc-heading-wrap">
+      <h2 class="pc-title">Popular Courses</h2>
+      <!-- curved underline SVG (keeps alignment & scale) -->
+      <svg class="pc-underline" viewBox="0 0 200 20" aria-hidden="true" focusable="false">
+        <path d="M8 12 C48 2,152 2,192 12" stroke="#0b7b78" stroke-width="4" fill="none" stroke-linecap="round"/>
+      </svg>
+    </div>
+
+    <div class="pc-filters" role="tablist" aria-label="Course filters">
+      <button class="pc-filter pc-filter--active" role="tab" aria-selected="true" data-filter="all">All Programme</button>
+      <button class="pc-filter" role="tab" aria-selected="false" data-filter="uiux">Ui/Ux Design</button>
+      <button class="pc-filter" role="tab" aria-selected="false" data-filter="program">Program Design</button>
+      <button class="pc-filter" role="tab" aria-selected="false" data-filter="web">Program Design</button>
+      <button class="pc-filter" role="tab" aria-selected="false" data-filter="mobile">Program Design</button>
+    </div>
+
+  </div>
+</section>
+
+
+<section class="courses-section" aria-label="Popular Courses list">
+  <div class="container courses-inner">
+
+    <div class="courses-grid">
+      <!-- Card 1 -->
+      <article class="course-card">
+        <div class="card-media">
+          <!-- REPLACE src with your hero image file for this card -->
+          <img class="card-top-img" src="Rectangle 2749.png" alt="Course image 1">
+          <div class="students-badge">
+            <div class="avatars">
+              <!-- inline SVG avatars (replace with <img> if you want) -->
+              <svg class="avatar" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><circle cx="16" cy="16" r="16" fill="#f6b26b"/></svg>
+              <svg class="avatar" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><circle cx="16" cy="16" r="16" fill="#6fa8dc"/></svg>
+              <svg class="avatar" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><circle cx="16" cy="16" r="16" fill="#93c47d"/></svg>
+            </div>
+            <span class="students-count">+ 40 students</span>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <div class="card-date">1 - 28 July 2022</div>
+          <h4 class="card-title">Product Management Basic - Course</h4>
+          <p class="card-desc">Product Management Masterclass, you will learn with Sarah Johnson - Head of Product Customer Platform Gojek Indonesia.</p>
+
+          <div class="card-footer">
+            <button class="btn-enroll" data-course="Product Management Basic">Enroll Now</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 2 -->
+      <article class="course-card">
+        <div class="card-media">
+          <img class="card-top-img" src="Rectangle 2749-1.png" alt="Course image 2">
+          <div class="students-badge">
+            <div class="avatars">
+              <svg class="avatar" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><circle cx="16" cy="16" r="16" fill="#ffd966"/></svg>
+              <svg class="avatar" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><circle cx="16" cy="16" r="16" fill="#6fa8dc"/></svg>
+            </div>
+            <span class="students-count">+ 11 students</span>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <div class="card-date">1 - 28 July 2022</div>
+          <h4 class="card-title">BM Data Science Professional Certificate</h4>
+          <p class="card-desc">Product Management Masterclass, you will learn with Sarah Johnson - Head of Product Customer Platform Gojek Indonesia.</p>
+
+          <div class="card-footer">
+            <button class="btn-enroll" data-course="BM Data Science">Enroll Now</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 3 -->
+      <article class="course-card">
+        <div class="card-media">
+          <img class="card-top-img" src="Rectangle 2749-2.png" alt="Course image 3">
+          <div class="students-badge">
+            <div class="avatars">
+              <svg class="avatar" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><circle cx="16" cy="16" r="16" fill="#6fa8dc"/></svg>
+              <svg class="avatar" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><circle cx="16" cy="16" r="16" fill="#f6b26b"/></svg>
+              <svg class="avatar" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><circle cx="16" cy="16" r="16" fill="#93c47d"/></svg>
+              <svg class="avatar" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><circle cx="16" cy="16" r="16" fill="#a4c2f4"/></svg>
+            </div>
+            <span class="students-count">+ 234 students</span>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <div class="card-date">1 - 28 July 2022</div>
+          <h4 class="card-title">The Science of Well-Being</h4>
+          <p class="card-desc">Product Management Masterclass, you will learn with Sarah Johnson - Head of Product Customer Platform Gojek Indonesia.</p>
+
+          <div class="card-footer">
+            <button class="btn-enroll" data-course="Science of Well-Being">Enroll Now</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- Card 4 -->
+      <article class="course-card">
+        <div class="card-media">
+          <img class="card-top-img" src="Rectangle 2749-3.png" alt="Course image 4">
+          <div class="students-badge">
+            <div class="avatars">
+              <svg class="avatar" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><circle cx="16" cy="16" r="16" fill="#93c47d"/></svg>
+              <svg class="avatar" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><circle cx="16" cy="16" r="16" fill="#ffd966"/></svg>
+              <svg class="avatar" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><circle cx="16" cy="16" r="16" fill="#6fa8dc"/></svg>
+            </div>
+            <span class="students-count">+ 342 students</span>
+          </div>
+        </div>
+
+        <div class="card-body">
+          <div class="card-date">1 - 28 July 2022</div>
+          <h4 class="card-title">Python for Everybody Specialization</h4>
+          <p class="card-desc">Product Management Masterclass, you will learn with Sarah Johnson - Head of Product Customer Platform Gojek Indonesia.</p>
+
+          <div class="card-footer">
+            <button class="btn-enroll" data-course="Python Specialization">Enroll Now</button>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <div class="courses-seeall">
+      <button class="btn-seeall">See all</button>
+    </div>
+
+  </div>
+</section>
+
+<section class="how-it-works" aria-label="How it works">
+  <div class="hiw-inner container">
+
+    <h2 class="hiw-title">How It Works</h2>
+
+    <div class="hiw-row">
+      <!-- Step 1 -->
+      <div class="hiw-step">
+        <div class="hiw-icon" aria-hidden="true">
+          <!-- small "login" icon; replace if you want -->
+          <svg viewBox="0 0 24 24" width="28" height="28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M10 17l5-5-5-5" stroke="#19A5E6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M5 12h10" stroke="#19A5E6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div class="hiw-label">Sign Up</div>
+      </div>
+
+      <!-- Arrow -->
+      <div class="hiw-arrow" aria-hidden="true">
+        <!-- dotted curved arrow SVG -->
+        <svg viewBox="0 0 120 50" preserveAspectRatio="xMidYMid meet" class="hiw-arrow-svg">
+          <path class="dash" d="M6 38 C24 8, 96 8, 114 38" fill="none" stroke="#000" stroke-width="2" stroke-dasharray="2 6" stroke-linecap="round"/>
+          <path d="M110 35 l6 8 l-8 -4" fill="#000"/> <!-- simple arrow head -->
+        </svg>
+      </div>
+
+      <!-- Step 2 -->
+      <div class="hiw-step">
+        <div class="hiw-icon">
+          <!-- cap icon -->
+          <svg viewBox="0 0 24 24" width="28" height="28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M12 3 L2 8l10 5 10-5-10-5z" stroke="#19A5E6" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" fill="#19A5E6" opacity="0.08"/>
+            <path d="M2 8v4c0 1.5 4 3.5 10 3.5s10-2 10-3.5V8" stroke="#19A5E6" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </div>
+        <div class="hiw-label">Choose Courses</div>
+      </div>
+
+      <!-- Arrow -->
+      <div class="hiw-arrow" aria-hidden="true">
+        <svg viewBox="0 0 120 50" preserveAspectRatio="xMidYMid meet" class="hiw-arrow-svg">
+          <path class="dash" d="M6 38 C24 8, 96 8, 114 38" fill="none" stroke="#000" stroke-width="2" stroke-dasharray="2 6" stroke-linecap="round"/>
+          <path d="M110 35 l6 8 l-8 -4" fill="#000"/>
+        </svg>
+      </div>
+
+      <!-- Step 3 -->
+      <div class="hiw-step">
+        <div class="hiw-icon">
+          <!-- monitor icon -->
+          <svg viewBox="0 0 24 24" width="28" height="28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect x="3" y="4" width="18" height="12" rx="1.2" stroke="#19A5E6" stroke-width="1.6" fill="#19A5E6" opacity="0.06"/>
+            <path d="M8 19h8" stroke="#19A5E6" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="hiw-label">Start Learning</div>
+      </div>
+
+      <!-- Arrow -->
+      <div class="hiw-arrow" aria-hidden="true">
+        <svg viewBox="0 0 120 50" preserveAspectRatio="xMidYMid meet" class="hiw-arrow-svg">
+          <path class="dash" d="M6 38 C24 8, 96 8, 114 38" fill="none" stroke="#000" stroke-width="2" stroke-dasharray="2 6" stroke-linecap="round"/>
+          <path d="M110 35 l6 8 l-8 -4" fill="#000"/>
+        </svg>
+      </div>
+
+      <!-- Step 4 -->
+      <div class="hiw-step">
+        <div class="hiw-icon">
+          <!-- badge icon -->
+          <svg viewBox="0 0 24 24" width="28" height="28" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="12" cy="8" r="3.2" stroke="#19A5E6" stroke-width="1.6" fill="#19A5E6" opacity="0.06"/>
+            <path d="M6 16l6-3 6 3v3l-6-3-6 3v-3z" stroke="#19A5E6" stroke-width="1.4" fill="#19A5E6" opacity="0.06"/>
+          </svg>
+        </div>
+        <div class="hiw-label">Earn Certificates</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- HERO: centered heading with angled side artworks -->
+<section class="hero-angled">
+  <div class="hero-angled__art hero-angled__art--left">
+    <!-- replace with your left artwork file (keeps shape/rounded corners) -->
+    <img src="c1.png" alt="Left artwork" class="hero-art-img">
+  </div>
+
+  <div class="hero-angled__art hero-angled__art--right">
+    <!-- replace with your right artwork file -->
+    <img src="c2.png" alt="Right artwork" class="hero-art-img">
+  </div>
+
+  <div class="hero-angled__content container">
+    <p class="hero-eyebrow">PROVIDING AMAZING</p>
+    <h1 class="hero-headline">Education wordpress theme</h1>
+    <p class="hero-sub">The next level of LMS WordPress Theme. Learn anytime and anywhere.</p>
+    <a class="hero-cta" href="#courses">Explorer Course</a>
+  </div>
+</section>
+
+<section class="blogs-header">
+  <div class="blogs-header__inner container">
+
+    <!-- Left arrow image -->
+    <img src="Group 237681.png" alt="decorative arrow" class="blogs-arrow">
+
+    <div class="blogs-title-group">
+      <h2 class="blogs-title">Blogs</h2>
+      <p class="blogs-subtitle">Lorem Ipsum is simply dummy text of the printing.</p>
+    </div>
+
+  </div>
+</section>
+
+
+<section class="blogs-cards">
+  <div class="blogs-cards__inner container">
+
+    <!-- CARD 1 -->
+    <article class="blog-card">
+      <div class="blog-img-wrap">
+        <img src="Group 354.png" alt="blog image 1" class="blog-img">
+      </div>
+
+      <h3 class="blog-name">sam.jam</h3>
+      <p class="blog-desc">
+        Ut enim ad minim veniam, quis nost exercitation ullamco laboris nisi ut aliquip ex commodo.
+      </p>
+
+      <div class="blog-footer">
+        <a href="#" class="blog-more">See More</a>
+
+        <div class="blog-socials">
+          <img src="instagram.webp" alt="Instagram" class="social-icon">
+          <img src="Linkedin.png" alt="LinkedIn" class="social-icon">
+        </div>
+      </div>
+    </article>
+
+    <!-- CARD 2 -->
+    <article class="blog-card">
+      <div class="blog-img-wrap">
+        <img src="Group 338.png" alt="blog image 2" class="blog-img">
+      </div>
+
+      <h3 class="blog-name">sam.jam</h3>
+      <p class="blog-desc">
+        Ut enim ad minim veniam, quis nost exercitation ullamco laboris nisi ut aliquip ex commodo.
+      </p>
+
+      <div class="blog-footer">
+        <a href="#" class="blog-more">See More</a>
+
+        <div class="blog-socials">
+          <img src="instagram.webp" alt="Instagram" class="social-icon">
+          <img src="Linkedin.png" alt="LinkedIn" class="social-icon">
+        </div>
+      </div>
+    </article>
+
+    <!-- CARD 3 -->
+    <article class="blog-card">
+      <div class="blog-img-wrap">
+        <img src="Group 339.png" alt="blog image 3" class="blog-img">
+      </div>
+
+      <h3 class="blog-name">jam</h3>
+      <p class="blog-desc">
+        Ut enim ad minim veniam, quis nost exercitation ullamco laboris nisi ut aliquip ex commodo.
+      </p>
+
+      <div class="blog-footer">
+        <a href="#" class="blog-more">See More</a>
+
+        <div class="blog-socials">
+          <img src="instagram.webp" alt="Instagram" class="social-icon">
+          <img src="Linkedin.png" alt="LinkedIn" class="social-icon">
+        </div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+
+<!-- COMMUNITY HERO (section only) -->
+<section class="community-hero" aria-label="Join community">
+  <div class="community-inner container">
+
+    <!-- LEFT: text + CTA -->
+    <div class="community-col community-col--left">
+      <h2 class="community-title">Start growing with our community</h2>
+      <p class="community-sub">Lorem ipsum dolor sit amet consectetur adipisicing elit</p>
+
+      <div class="community-cta-wrap">
+        <a href="#join" class="btn community-cta">Join community</a>
+      </div>
+    </div>
+
+    <!-- RIGHT: main image + floating avatars -->
+    <div class="community-col community-col--right" id="communityRight">
+      <!-- main person image (replace file) -->
+      <img src="community.png" alt="Student holding books" class="community-main-img" id="communityMain">
+
+      <!-- floating avatar images (replace files) -->
+      <img src="Ellipse 2.png" alt="Avatar 1" class="community-avatar av-1" data-speed="0.9">
+      <img src="Ellipse 4.png" alt="Avatar 2" class="community-avatar av-2" data-speed="1.05">
+      <img src="Ellipse 3.png" alt="Avatar 3" class="community-avatar av-3" data-speed="1.1">
+      <img src="Ellipse 1.png" alt="Avatar 4" class="community-avatar av-4" data-speed="0.85">
+    </div>
+
+  </div>
+</section>
+
+
+<section class="about-section">
+  <div class="about-container">
+
+    <!-- LEFT SIDE IMAGES (only two images exactly like screenshot) -->
+    <div class="about-images">
+      <img src="Image.png" alt="About Image 1" class="about-img about-img-1">
+      <img src="Image-1.png" alt="About Image 2" class="about-img about-img-2">
+
+      <!-- small decoration (you can replace image if needed) -->
+      <img src="about-deco.png" alt="" class="about-deco">
+    </div>
+
+    <!-- RIGHT SIDE CONTENT -->
+    <div class="about-content">
+      <p class="about-eyebrow">A B I T</p>
+      <h2 class="about-title">ABOUT US</h2>
+
+      <p class="about-text">
+        From they fine john he give of rich he. They age and draw mrs like.
+        Improving end distrusts may instantly was household applauded incommode.
+        Why kept very ever home mrs. Considered sympathize ten uncommonly
+        occasional assistance sufficient not.
+      </p>
+
+      <a href="#" class="about-btn">EXPLORE MORE</a>
+    </div>
+
+  </div>
+</section>
+<br>
+<br>
+<footer class="site-footer">
+
+    <!-- LOGO -->
+    <div class="footer-logo">
+      <!-- change src="logo.png" to your real logo path -->
+      <img src="Ilmera logo.png" alt="The ILMERA logo">
+    </div>
+
+    <!-- MENU -->
+    <nav class="footer-nav">
+      <a href="#">Home</a>
+      <a href="#">About us</a>
+      <a href="#">Courses</a>
+      <a href="#">Blogs</a>
+      <a href="#">Contact us</a>
+    </nav>
+
+    <!-- PARAGRAPH -->
+    <p class="footer-text">
+      Lörem ipsum od ohet dilogi. Bell trabel, samuligt, ohöbel utom diska.
+      Jinesade bel när feras redorade i belogi. FAR paratyp i muvåning, och
+      pesask vyfisat. Viktiga poddradio har un mad och inde.
+    </p>
+
+    <!-- BOTTOM BLUE BAR + ICONS -->
+    <div class="footer-bottom">
+      <div class="footer-social">
+        <a href="#" aria-label="Facebook">f</a>
+        <a href="#" aria-label="Twitter">𝕏</a>
+        <a href="#" aria-label="LinkedIn">in</a>
+        <a href="#" aria-label="Instagram"><img src="footer.png"></a>
+      </div>
+    </div>
+     
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

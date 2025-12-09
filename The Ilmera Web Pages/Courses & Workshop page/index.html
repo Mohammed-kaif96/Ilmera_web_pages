@@ -1,0 +1,703 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Ilmera — Courses & Workshops</title>
+
+  <!-- Google font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header role="banner" aria-label="Main header">
+    <div class="nav-wrap">
+
+      <!-- Logo (replace src with your logo file) -->
+      <div class="brand">
+        <a href="index.html" aria-label="Go to Ilmera homepage">
+          <img src="Ilmera logo.png" alt="Ilmera logo">
+        </a>
+      </div>
+
+      <!-- Mobile toggle -->
+      <button class="mobile-toggle" aria-controls="primary-navigation" aria-expanded="false" aria-label="Open menu">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M3 6h18M3 12h18M3 18h18" stroke="#111" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </button>
+
+      <!-- Nav (desktop) -->
+      <nav id="primary-navigation" role="navigation" aria-label="Primary">
+        <ul class="nav-list" role="menubar" aria-hidden="false">
+          <li role="none"><button class="nav-item active" role="menuitem" data-key="home">Home</button></li>
+          <li role="none"><button class="nav-item" role="menuitem" data-key="about">About us</button></li>
+          <li role="none"><button class="nav-item" role="menuitem" data-key="courses">Courses</button></li>
+          <li role="none"><button class="nav-item" role="menuitem" data-key="workshops">Blogs</button></li>
+          <li role="none"><button class="nav-item" role="menuitem" data-key="contact">Contact us</button></li>
+        </ul>
+      </nav>
+
+      <!-- CTA -->
+      <div class="cta">
+        <a class="btn-register" href="menuitem" role="button">Register now</a>
+      </div>
+    </div>
+
+    <!-- Mobile menu -->
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <ul class="nav-list mobile-nav-list" role="menu" aria-label="Mobile primary">
+        <li><button class="nav-item active" data-key="home">Home</button></li>
+        <li><button class="nav-item" data-key="about">About us</button></li>
+        <li><button class="nav-item" data-key="courses">Courses</button></li>
+        <li><button class="nav-item" data-key="workshops">Blogs</button></li>
+        <li><button class="nav-item" data-key="contact">Contact us</button></li>
+      </ul>
+
+      <a class="btn-register mobile-btn" href="register.html">Register now</a>
+    </div>
+
+    <div class="nav-bottom-line" aria-hidden="true"></div>
+  </header>
+
+  
+  <!-- Hero section (drop into your page) -->
+<section class="ilm-hero" aria-label="Hero: relevance message">
+  <div class="ilm-hero-inner">
+    <div class="ilm-hero-text" id="ilm-hero-text">
+      <h1>
+        <span class="ilm-line ilm-line-dark"><b>The number one factor in</b></span>
+        <span class="ilm-line ilm-line-accent"><b>relevance drives out resistance.</b></span>
+      </h1>
+    </div>
+
+    <div class="ilm-hero-image" id="ilm-hero-image">
+      <!-- Replace the src with your image path -->
+      <img src="hero section.png" alt="Person working on laptop" loading="lazy">
+    </div>
+  </div>
+</section>
+
+
+<!-- Popular Courses section (drop into page) -->
+<section class="ilm-popular" aria-labelledby="ilm-popular-title">
+  <div class="ilm-popular-inner">
+
+    <h2 id="ilm-popular-title" class="ilm-popular-title">
+      <h1>Popular Courses</h1>
+      <svg class="ilm-popular-underline" width="220" height="28" viewBox="0 0 220 28" aria-hidden="true">
+        <path d="M6 14 C60 6,160 6,214 14" stroke="#0b7f7f" stroke-width="4" fill="none" stroke-linecap="round" />
+      </svg>
+    </h2>
+
+    <nav class="ilm-filter-wrap" role="tablist" aria-label="Course filters">
+      <button class="ilm-filter-btn ilm-active" data-key="all" role="tab" aria-selected="true">All Programme</button>
+      <button class="ilm-filter-btn" data-key="uiux" role="tab" aria-selected="false">Ui/Ux Design</button>
+      <button class="ilm-filter-btn" data-key="program" role="tab" aria-selected="false">Program Design</button>
+      <button class="ilm-filter-btn" data-key="web" role="tab" aria-selected="false">Program Design</button>
+      <button class="ilm-filter-btn" data-key="ml" role="tab" aria-selected="false">Program Design</button>
+      <button class="ilm-filter-btn" data-key="other" role="tab" aria-selected="false">Program Design</button>
+    </nav>
+
+  </div>
+</section>
+
+
+
+<!-- Courses Cards: drop into your page -->
+<section class="ilm-cards-section" aria-label="Course cards">
+  <div class="ilm-cards-inner">
+
+    <!-- Card 1 -->
+    <article class="ilm-card" data-category="program">
+      <div class="ilm-card-top">
+        <img class="ilm-card-top-img" src="Rectangle 2749.png" alt="Product Management image" loading="lazy">
+      </div>
+
+      <div class="ilm-card-body">
+        <div class="ilm-avatars">
+          <div class="ilm-avatars-row">
+            <img src="Rectangle 2749.png" alt="" aria-hidden="true">
+            <img src="Rectangle 2749-1.png" alt="" aria-hidden="true">
+            <img src="Rectangle 2749-2.png" alt="" aria-hidden="true">
+            <img src="Rectangle 2749-3.png" alt="" aria-hidden="true">
+          </div>
+          <span class="ilm-avatars-count">+ 40 students</span>
+        </div>
+
+        <time class="ilm-date" datetime="2022-07-01">1 - 28 July 2022</time>
+
+        <h3 class="ilm-card-title">Product Management Basic - Course</h3>
+
+        <p class="ilm-card-desc">
+          Product Management Masterclass, you will learn with Sarah Johnson - Head of Product Customer Platform Gojek Indonesia.
+        </p>
+
+        <div class="ilm-card-footer">
+          <button class="ilm-enroll-btn" type="button" data-course="product-management">Enroll Now</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Card 2 -->
+    <article class="ilm-card" data-category="program">
+      <div class="ilm-card-top">
+        <img class="ilm-card-top-img" src="Rectangle 2749-1.png" alt="BM Data Science image" loading="lazy">
+      </div>
+
+      <div class="ilm-card-body">
+        <div class="ilm-avatars">
+          <div class="ilm-avatars-row">
+            <img src="Rectangle 2749.png" alt="" aria-hidden="true">
+            <img src="Rectangle 2749-1.png" alt="" aria-hidden="true">
+            <img src="Rectangle 2749-2.png" alt="" aria-hidden="true">
+            <img src="Rectangle 2749-3.png" alt="" aria-hidden="true">
+          </div>
+          <span class="ilm-avatars-count">+ 11 students</span>
+        </div>
+
+        <time class="ilm-date" datetime="2022-07-01">1 - 28 July 2022</time>
+
+        <h3 class="ilm-card-title">BM Data Science Professional Certificate</h3>
+
+        <p class="ilm-card-desc">
+          Product Management Masterclass, you will learn with Sarah Johnson - Head of Product Customer Platform Gojek Indonesia.
+        </p>
+
+        <div class="ilm-card-footer">
+          <button class="ilm-enroll-btn" type="button" data-course="bm-data-science">Enroll Now</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Card 3 -->
+    <article class="ilm-card" data-category="wellbeing">
+      <div class="ilm-card-top">
+        <img class="ilm-card-top-img" src="Rectangle 2749-2.png" alt="Science of Well-Being image" loading="lazy">
+      </div>
+
+      <div class="ilm-card-body">
+        <div class="ilm-avatars">
+          <div class="ilm-avatars-row">
+            <img src="Rectangle 2749.png" alt="" aria-hidden="true">
+            <img src="Rectangle 2749-1.png" alt="" aria-hidden="true">
+            <img src="Rectangle 2749-2.png" alt="" aria-hidden="true">
+            <img src="Rectangle 2749-3.png" alt="" aria-hidden="true">
+          </div>
+          <span class="ilm-avatars-count">+ 234 students</span>
+        </div>
+
+        <time class="ilm-date" datetime="2022-07-01">1 - 28 July 2022</time>
+
+        <h3 class="ilm-card-title">The Science of Well-Being</h3>
+
+        <p class="ilm-card-desc">
+          Product Management Masterclass, you will learn with Sarah Johnson - Head of Product Customer Platform Gojek Indonesia.
+        </p>
+
+        <div class="ilm-card-footer">
+          <button class="ilm-enroll-btn" type="button" data-course="well-being">Enroll Now</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Card 4 -->
+    <article class="ilm-card" data-category="python">
+      <div class="ilm-card-top">
+        <img class="ilm-card-top-img" src="Rectangle 2749-3.png" alt="Python for Everybody image" loading="lazy">
+      </div>
+
+      <div class="ilm-card-body">
+        <div class="ilm-avatars">
+          <div class="ilm-avatars-row">
+            <img src="Rectangle 2749.png" alt="" aria-hidden="true">
+            <img src="Rectangle 2749-1.png" alt="" aria-hidden="true">
+            <img src="Rectangle 2749-2.png" alt="" aria-hidden="true">
+            <img src="Rectangle 2749-3.png" alt="" aria-hidden="true">
+          </div>
+          <span class="ilm-avatars-count">+ 342 students</span>
+        </div>
+
+        <time class="ilm-date" datetime="2022-07-01">1 - 28 July 2022</time>
+
+        <h3 class="ilm-card-title">Python for Everybody Specialization</h3>
+
+        <p class="ilm-card-desc">
+          Product Management Masterclass, you will learn with Sarah Johnson - Head of Product Customer Platform Gojek Indonesia.
+        </p>
+
+        <div class="ilm-card-footer">
+          <button class="ilm-enroll-btn" type="button" data-course="python">Enroll Now</button>
+        </div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+
+<!-- Courses Cards: drop into your page -->
+<section class="ilm-cards-section" aria-label="Course cards">
+  <div class="ilm-cards-inner">
+
+    <!-- Card 1 -->
+    <article class="ilm-card" data-category="program">
+      <div class="ilm-card-top">
+        <img class="ilm-card-top-img" src="Rectangle 2749.png" alt="Product Management image" loading="lazy">
+      </div>
+
+      <div class="ilm-card-body">
+        <div class="ilm-avatars">
+          <div class="ilm-avatars-row">
+            <img src="Rectangle 2749.png" alt="" aria-hidden="true">
+            <img src="Rectangle 2749-1.png" alt="" aria-hidden="true">
+            <img src="Rectangle 2749-2.png" alt="" aria-hidden="true">
+            <img src="Rectangle 2749-3.png" alt="" aria-hidden="true">
+          </div>
+          <span class="ilm-avatars-count">+ 40 students</span>
+        </div>
+
+        <time class="ilm-date" datetime="2022-07-01">1 - 28 July 2022</time>
+
+        <h3 class="ilm-card-title">Product Management Basic - Course</h3>
+
+        <p class="ilm-card-desc">
+          Product Management Masterclass, you will learn with Sarah Johnson - Head of Product Customer Platform Gojek Indonesia.
+        </p>
+
+        <div class="ilm-card-footer">
+          <button class="ilm-enroll-btn" type="button" data-course="product-management">Enroll Now</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Card 2 -->
+    <article class="ilm-card" data-category="program">
+      <div class="ilm-card-top">
+        <img class="ilm-card-top-img" src="Rectangle 2749-1.png" alt="BM Data Science image" loading="lazy">
+      </div>
+
+      <div class="ilm-card-body">
+        <div class="ilm-avatars">
+          <div class="ilm-avatars-row">
+            <img src="Rectangle 2749.png" alt="" aria-hidden="true">
+            <img src="Rectangle 2749-1.png" alt="" aria-hidden="true">
+            <img src="Rectangle 2749-2.png" alt="" aria-hidden="true">
+            <img src="Rectangle 2749-3.png" alt="" aria-hidden="true">
+          </div>
+          <span class="ilm-avatars-count">+ 11 students</span>
+        </div>
+
+        <time class="ilm-date" datetime="2022-07-01">1 - 28 July 2022</time>
+
+        <h3 class="ilm-card-title">BM Data Science Professional Certificate</h3>
+
+        <p class="ilm-card-desc">
+          Product Management Masterclass, you will learn with Sarah Johnson - Head of Product Customer Platform Gojek Indonesia.
+        </p>
+
+        <div class="ilm-card-footer">
+          <button class="ilm-enroll-btn" type="button" data-course="bm-data-science">Enroll Now</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Card 3 -->
+    <article class="ilm-card" data-category="wellbeing">
+      <div class="ilm-card-top">
+        <img class="ilm-card-top-img" src="Rectangle 2749-2.png" alt="Science of Well-Being image" loading="lazy">
+      </div>
+
+      <div class="ilm-card-body">
+        <div class="ilm-avatars">
+          <div class="ilm-avatars-row">
+            <img src="Rectangle 2749.png" alt="" aria-hidden="true">
+            <img src="Rectangle 2749-1.png" alt="" aria-hidden="true">
+            <img src="Rectangle 2749-2.png" alt="" aria-hidden="true">
+            <img src="Rectangle 2749-3.png" alt="" aria-hidden="true">
+          </div>
+          <span class="ilm-avatars-count">+ 234 students</span>
+        </div>
+
+        <time class="ilm-date" datetime="2022-07-01">1 - 28 July 2022</time>
+
+        <h3 class="ilm-card-title">The Science of Well-Being</h3>
+
+        <p class="ilm-card-desc">
+          Product Management Masterclass, you will learn with Sarah Johnson - Head of Product Customer Platform Gojek Indonesia.
+        </p>
+
+        <div class="ilm-card-footer">
+          <button class="ilm-enroll-btn" type="button" data-course="well-being">Enroll Now</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Card 4 -->
+    <article class="ilm-card" data-category="python">
+      <div class="ilm-card-top">
+        <img class="ilm-card-top-img" src="Rectangle 2749-3.png" alt="Python for Everybody image" loading="lazy">
+      </div>
+
+      <div class="ilm-card-body">
+        <div class="ilm-avatars">
+          <div class="ilm-avatars-row">
+            <img src="Rectangle 2749.png" alt="" aria-hidden="true">
+            <img src="Rectangle 2749-1.png" alt="" aria-hidden="true">
+            <img src="Rectangle 2749-2.png" alt="" aria-hidden="true">
+            <img src="Rectangle 2749-3.png" alt="" aria-hidden="true">
+          </div>
+          <span class="ilm-avatars-count">+ 342 students</span>
+        </div>
+
+        <time class="ilm-date" datetime="2022-07-01">1 - 28 July 2022</time>
+
+        <h3 class="ilm-card-title">Python for Everybody Specialization</h3>
+
+        <p class="ilm-card-desc">
+          Product Management Masterclass, you will learn with Sarah Johnson - Head of Product Customer Platform Gojek Indonesia.
+        </p>
+
+        <div class="ilm-card-footer">
+          <button class="ilm-enroll-btn" type="button" data-course="python">Enroll Now</button>
+        </div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- Features Courses -->
+<section class="ilm-features" aria-labelledby="ilm-features-title">
+  <div class="ilm-features-inner">
+
+    <h2 id="ilm-features-title" class="ilm-features-title">
+      <h1>Features Courses</h1>
+      <!-- decorative underline (scales) -->
+      <svg class="ilm-features-underline" width="260" height="32" viewBox="0 0 260 32" aria-hidden="true" focusable="false">
+        <path d="M8 16 C80 6,180 6,252 16" stroke="#0b7f7f" stroke-width="4" fill="none" stroke-linecap="round"/>
+      </svg>
+    </h2>
+
+    <!-- Filters container (role=tablist for accessibility) -->
+    <nav class="ilm-features-filters" role="tablist" aria-label="Feature course filters">
+      <button class="ilm-filter-btn ilm-active" role="tab" aria-selected="true" data-key="all">All Programme</button>
+      <button class="ilm-filter-btn" role="tab" aria-selected="false" data-key="uiux">Ui/Ux Design</button>
+      <button class="ilm-filter-btn" role="tab" aria-selected="false" data-key="program">Program Design</button>
+      <button class="ilm-filter-btn" role="tab" aria-selected="false" data-key="web">Web Dev</button>
+      <button class="ilm-filter-btn" role="tab" aria-selected="false" data-key="ml">ML & AI</button>
+      <button class="ilm-filter-btn" role="tab" aria-selected="false" data-key="cloud">Cloud</button>
+    </nav>
+
+  </div>
+</section>
+
+
+<!-- Courses Cards: drop into your page -->
+<section class="ilm-cards-section" aria-label="Course cards">
+  <div class="ilm-cards-inner">
+
+    <!-- Card 1 -->
+    <article class="ilm-card" data-category="program">
+      <div class="ilm-card-top">
+        <img class="ilm-card-top-img" src="Rectangle 2749.png" alt="Product Management image" loading="lazy">
+      </div>
+
+      <div class="ilm-card-body">
+        <div class="ilm-avatars">
+          <div class="ilm-avatars-row">
+            <img src="Rectangle 2749.png" alt="" aria-hidden="true">
+            <img src="Rectangle 2749-1.png" alt="" aria-hidden="true">
+            <img src="Rectangle 2749-2.png" alt="" aria-hidden="true">
+            <img src="Rectangle 2749-3.png" alt="" aria-hidden="true">
+          </div>
+          <span class="ilm-avatars-count">+ 40 students</span>
+        </div>
+
+        <time class="ilm-date" datetime="2022-07-01">1 - 28 July 2022</time>
+
+        <h3 class="ilm-card-title">Product Management Basic - Course</h3>
+
+        <p class="ilm-card-desc">
+          Product Management Masterclass, you will learn with Sarah Johnson - Head of Product Customer Platform Gojek Indonesia.
+        </p>
+
+        <div class="ilm-card-footer">
+          <button class="ilm-enroll-btn" type="button" data-course="product-management">Enroll Now</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Card 2 -->
+    <article class="ilm-card" data-category="program">
+      <div class="ilm-card-top">
+        <img class="ilm-card-top-img" src="Rectangle 2749-1.png" alt="BM Data Science image" loading="lazy">
+      </div>
+
+      <div class="ilm-card-body">
+        <div class="ilm-avatars">
+          <div class="ilm-avatars-row">
+            <img src="Rectangle 2749.png" alt="" aria-hidden="true">
+            <img src="Rectangle 2749-1.png" alt="" aria-hidden="true">
+            <img src="Rectangle 2749-2.png" alt="" aria-hidden="true">
+            <img src="Rectangle 2749-3.png" alt="" aria-hidden="true">
+          </div>
+          <span class="ilm-avatars-count">+ 11 students</span>
+        </div>
+
+        <time class="ilm-date" datetime="2022-07-01">1 - 28 July 2022</time>
+
+        <h3 class="ilm-card-title">BM Data Science Professional Certificate</h3>
+
+        <p class="ilm-card-desc">
+          Product Management Masterclass, you will learn with Sarah Johnson - Head of Product Customer Platform Gojek Indonesia.
+        </p>
+
+        <div class="ilm-card-footer">
+          <button class="ilm-enroll-btn" type="button" data-course="bm-data-science">Enroll Now</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Card 3 -->
+    <article class="ilm-card" data-category="wellbeing">
+      <div class="ilm-card-top">
+        <img class="ilm-card-top-img" src="Rectangle 2749-2.png" alt="Science of Well-Being image" loading="lazy">
+      </div>
+
+      <div class="ilm-card-body">
+        <div class="ilm-avatars">
+          <div class="ilm-avatars-row">
+            <img src="Rectangle 2749.png" alt="" aria-hidden="true">
+            <img src="Rectangle 2749-1.png" alt="" aria-hidden="true">
+            <img src="Rectangle 2749-2.png" alt="" aria-hidden="true">
+            <img src="Rectangle 2749-3.png" alt="" aria-hidden="true">
+          </div>
+          <span class="ilm-avatars-count">+ 234 students</span>
+        </div>
+
+        <time class="ilm-date" datetime="2022-07-01">1 - 28 July 2022</time>
+
+        <h3 class="ilm-card-title">The Science of Well-Being</h3>
+
+        <p class="ilm-card-desc">
+          Product Management Masterclass, you will learn with Sarah Johnson - Head of Product Customer Platform Gojek Indonesia.
+        </p>
+
+        <div class="ilm-card-footer">
+          <button class="ilm-enroll-btn" type="button" data-course="well-being">Enroll Now</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Card 4 -->
+    <article class="ilm-card" data-category="python">
+      <div class="ilm-card-top">
+        <img class="ilm-card-top-img" src="Rectangle 2749-3.png" alt="Python for Everybody image" loading="lazy">
+      </div>
+
+      <div class="ilm-card-body">
+        <div class="ilm-avatars">
+          <div class="ilm-avatars-row">
+            <img src="Rectangle 2749.png" alt="" aria-hidden="true">
+            <img src="Rectangle 2749-1.png" alt="" aria-hidden="true">
+            <img src="Rectangle 2749-2.png" alt="" aria-hidden="true">
+            <img src="Rectangle 2749-3.png" alt="" aria-hidden="true">
+          </div>
+          <span class="ilm-avatars-count">+ 342 students</span>
+        </div>
+
+        <time class="ilm-date" datetime="2022-07-01">1 - 28 July 2022</time>
+
+        <h3 class="ilm-card-title">Python for Everybody Specialization</h3>
+
+        <p class="ilm-card-desc">
+          Product Management Masterclass, you will learn with Sarah Johnson - Head of Product Customer Platform Gojek Indonesia.
+        </p>
+
+        <div class="ilm-card-footer">
+          <button class="ilm-enroll-btn" type="button" data-course="python">Enroll Now</button>
+        </div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+
+<!-- Courses Cards: drop into your page -->
+<section class="ilm-cards-section" aria-label="Course cards">
+  <div class="ilm-cards-inner">
+
+    <!-- Card 1 -->
+    <article class="ilm-card" data-category="program">
+      <div class="ilm-card-top">
+        <img class="ilm-card-top-img" src="Rectangle 2749.png" alt="Product Management image" loading="lazy">
+      </div>
+
+      <div class="ilm-card-body">
+        <div class="ilm-avatars">
+          <div class="ilm-avatars-row">
+            <img src="Rectangle 2749.png" alt="" aria-hidden="true">
+            <img src="Rectangle 2749-1.png" alt="" aria-hidden="true">
+            <img src="Rectangle 2749-2.png" alt="" aria-hidden="true">
+            <img src="Rectangle 2749-3.png" alt="" aria-hidden="true">
+          </div>
+          <span class="ilm-avatars-count">+ 40 students</span>
+        </div>
+
+        <time class="ilm-date" datetime="2022-07-01">1 - 28 July 2022</time>
+
+        <h3 class="ilm-card-title">Product Management Basic - Course</h3>
+
+        <p class="ilm-card-desc">
+          Product Management Masterclass, you will learn with Sarah Johnson - Head of Product Customer Platform Gojek Indonesia.
+        </p>
+
+        <div class="ilm-card-footer">
+          <button class="ilm-enroll-btn" type="button" data-course="product-management">Enroll Now</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Card 2 -->
+    <article class="ilm-card" data-category="program">
+      <div class="ilm-card-top">
+        <img class="ilm-card-top-img" src="Rectangle 2749-1.png" alt="BM Data Science image" loading="lazy">
+      </div>
+
+      <div class="ilm-card-body">
+        <div class="ilm-avatars">
+          <div class="ilm-avatars-row">
+            <img src="Rectangle 2749.png" alt="" aria-hidden="true">
+            <img src="Rectangle 2749-1.png" alt="" aria-hidden="true">
+            <img src="Rectangle 2749-2.png" alt="" aria-hidden="true">
+            <img src="Rectangle 2749-3.png" alt="" aria-hidden="true">
+          </div>
+          <span class="ilm-avatars-count">+ 11 students</span>
+        </div>
+
+        <time class="ilm-date" datetime="2022-07-01">1 - 28 July 2022</time>
+
+        <h3 class="ilm-card-title">BM Data Science Professional Certificate</h3>
+
+        <p class="ilm-card-desc">
+          Product Management Masterclass, you will learn with Sarah Johnson - Head of Product Customer Platform Gojek Indonesia.
+        </p>
+
+        <div class="ilm-card-footer">
+          <button class="ilm-enroll-btn" type="button" data-course="bm-data-science">Enroll Now</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Card 3 -->
+    <article class="ilm-card" data-category="wellbeing">
+      <div class="ilm-card-top">
+        <img class="ilm-card-top-img" src="Rectangle 2749-2.png" alt="Science of Well-Being image" loading="lazy">
+      </div>
+
+      <div class="ilm-card-body">
+        <div class="ilm-avatars">
+          <div class="ilm-avatars-row">
+            <img src="Rectangle 2749.png" alt="" aria-hidden="true">
+            <img src="Rectangle 2749-1.png" alt="" aria-hidden="true">
+            <img src="Rectangle 2749-2.png" alt="" aria-hidden="true">
+            <img src="Rectangle 2749-3.png" alt="" aria-hidden="true">
+          </div>
+          <span class="ilm-avatars-count">+ 234 students</span>
+        </div>
+
+        <time class="ilm-date" datetime="2022-07-01">1 - 28 July 2022</time>
+
+        <h3 class="ilm-card-title">The Science of Well-Being</h3>
+
+        <p class="ilm-card-desc">
+          Product Management Masterclass, you will learn with Sarah Johnson - Head of Product Customer Platform Gojek Indonesia.
+        </p>
+
+        <div class="ilm-card-footer">
+          <button class="ilm-enroll-btn" type="button" data-course="well-being">Enroll Now</button>
+        </div>
+      </div>
+    </article>
+
+    <!-- Card 4 -->
+    <article class="ilm-card" data-category="python">
+      <div class="ilm-card-top">
+        <img class="ilm-card-top-img" src="Rectangle 2749-3.png" alt="Python for Everybody image" loading="lazy">
+      </div>
+
+      <div class="ilm-card-body">
+        <div class="ilm-avatars">
+          <div class="ilm-avatars-row">
+            <img src="Rectangle 2749.png" alt="" aria-hidden="true">
+            <img src="Rectangle 2749-1.png" alt="" aria-hidden="true">
+            <img src="Rectangle 2749-2.png" alt="" aria-hidden="true">
+            <img src="Rectangle 2749-3.png" alt="" aria-hidden="true">
+          </div>
+          <span class="ilm-avatars-count">+ 342 students</span>
+        </div>
+
+        <time class="ilm-date" datetime="2022-07-01">1 - 28 July 2022</time>
+
+        <h3 class="ilm-card-title">Python for Everybody Specialization</h3>
+
+        <p class="ilm-card-desc">
+          Product Management Masterclass, you will learn with Sarah Johnson - Head of Product Customer Platform Gojek Indonesia.
+        </p>
+
+        <div class="ilm-card-footer">
+          <button class="ilm-enroll-btn" type="button" data-course="python">Enroll Now</button>
+        </div>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<footer class="site-footer">
+
+    <!-- LOGO -->
+    <div class="footer-logo">
+      <!-- change src="logo.png" to your real logo path -->
+      <img src="ilmera logo.png" alt="The ILMERA logo">
+    </div>
+
+    <!-- MENU -->
+    <nav class="footer-nav">
+      <a href="#">Home</a>
+      <a href="#">About us</a>
+      <a href="#">Courses</a>
+      <a href="#">Blogs</a>
+      <a href="#">Contact us</a>
+    </nav>
+
+    <!-- PARAGRAPH -->
+    <p class="footer-text">
+      Lörem ipsum od ohet dilogi. Bell trabel, samuligt, ohöbel utom diska.
+      Jinesade bel när feras redorade i belogi. FAR paratyp i muvåning, och
+      pesask vyfisat. Viktiga poddradio har un mad och inde.
+    </p>
+
+    <!-- BOTTOM BLUE BAR + ICONS -->
+    <div class="footer-bottom">
+      <div class="footer-social">
+        <a href="#" aria-label="Facebook">f</a>
+        <a href="#" aria-label="Twitter">𝕏</a>
+        <a href="#" aria-label="LinkedIn">in</a>
+        <a href="#" aria-label="Instagram"><img src="footer.png"</a>
+      </div>
+    </div>
+     
+    </div>
+  </footer>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
